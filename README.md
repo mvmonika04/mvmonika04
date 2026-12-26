@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./image_engg.png" alt="Monika M V - Embedded Software Engineer" width="100%" hight="25%">
+  <img src="./profile.jpeg" alt="Monika M V - Embedded Software Engineer" width="100%" hight="25%">
 </p>
 
 <h1 align="center">Hi 👋, I'm Monika M V</h1>
